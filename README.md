@@ -1,0 +1,1 @@
+# RPG-MV-LM-Studio-Translate-Plugin
